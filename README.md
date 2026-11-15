@@ -5,18 +5,18 @@ A curated collection of MiniMax H3 video prompts and notable creator examples, w
 
 **[Browse the visual gallery](<https://h3vid.app/minimax-h3-prompts>)** · [Open the MiniMax H3 Prompt Generator](<https://h3vid.app/minimax-h3-prompt-generator>)
 
-The collection currently contains **740 verified examples**, with sources reviewed through **2026-11-03**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
+The collection currently contains **753 verified examples**, with sources reviewed through **2026-11-15**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
 
 ## Browse by category
 
-- [Cinematic & camera](<#category-cinematic-camera>) (99)
+- [Cinematic & camera](<#category-cinematic-camera>) (101)
 - [Storyboards & sequences](<#category-storyboard>) (100)
-- [Anime & animation](<#category-anime-animation>) (56)
-- [References & consistency](<#category-reference-character>) (86)
+- [Anime & animation](<#category-anime-animation>) (57)
+- [References & consistency](<#category-reference-character>) (89)
 - [Music videos & dance](<#category-music-dance>) (83)
-- [Dialogue & audio](<#category-dialogue-audio>) (48)
+- [Dialogue & audio](<#category-dialogue-audio>) (51)
 - [Motion graphics & titles](<#category-motion-graphics>) (41)
-- [ComfyUI & workflows](<#category-workflows>) (227)
+- [ComfyUI & workflows](<#category-workflows>) (231)
 
 <a id="category-cinematic-camera"></a>
 
@@ -2808,6 +2808,46 @@ Isolate one ball against a plain background, then track its center over time bef
 **Shared by:** [Tony | World Model Lab](<https://x.com/tony_worldmodel>)
 
 [Original post on X](<https://x.com/tony_worldmodel/status/2114186434030805257>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#red-ball-projectile-trajectory-study>)
+
+<a id="crossview-source-depth-warp-camera-offset"></a>
+
+### CrossView Source and Depth Warp Camera Offset
+
+[![CrossView Warp diagram pairs a source video and depth warp to show a new camera view](<https://pbs.twimg.com/media/HWZrxD_awAA-d14.jpg>)](<https://x.com/dextune/status/2118538611914404229>)
+
+CrossView pairs the source clip with a depth-warp guide, using prompt text to fill unseen regions at a new camera angle.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Retain the source video for appearance and use the depth warp for geometry. Describe magenta unseen areas explicitly; the author suggests crossview at strength 0.8.
+
+**Shared by:** [DEXTUNE](<https://x.com/dextune>)
+
+[Original post on X](<https://x.com/dextune/status/2118538611914404229>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#crossview-source-depth-warp-camera-offset>)
+
+<a id="flf-overlapping-latents-seventeen-frame-offset"></a>
+
+### FLF Overlap with Seventeen Frame Offset
+
+[![Two helmeted riders on a motorcycle in the chained-image demonstration](<https://pbs.twimg.com/amplify_video_thumb/2120326206771884032/img/_nDYXoU_4TdfDibe.jpg>)](<https://x.com/kentskooking/status/2120327451285074041>)
+
+A ten-image H3 chain uses overlapping 73-frame chunks and a 17-frame end-guide offset to reduce pauses at joins.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Try short overlapping FLF chunks and shift each end-frame guide 17 frames forward as reported; compare junction motion against a normal chain before increasing length.
+
+**Shared by:** [Kentskooking](<https://x.com/kentskooking>)
+
+[Original post on X](<https://x.com/kentskooking/status/2120327451285074041>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#flf-overlapping-latents-seventeen-frame-offset>)
 
 <a id="category-storyboard"></a>
 
@@ -7184,6 +7224,26 @@ Inspect enlarged pixel edges, then apply grid alignment, palette reduction and a
 
 [Original post on X](<https://x.com/airi_ai_navi/status/2114916317459599387>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pixel-grid-32-color-twelve-fps-postprocess>)
 
+<a id="seamless-anime-vae-texture-decode-tradeoff"></a>
+
+### Seamless Anime VAE Texture and Decode Tradeoff
+
+[![An anime character holds a transparent umbrella on a rainy street in the decoder comparison preview](<https://pbs.twimg.com/amplify_video_thumb/2117572787774828545/img/lRo4UnooyE2_IaLG.jpg>)](<https://x.com/yu_ichi_suzuki/status/2117572812651233780>)
+
+A four-decoder H3 anime comparison weighs flat cel shading and cleaner lines against texture retention and decode time.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep the generated latents fixed and compare stock, Sol and Seamless decoders; choose uniform cel fills or retained texture before optimizing decode speed.
+
+**Shared by:** [鈴木憂一 | Highdrama](<https://x.com/yu_ichi_suzuki>)
+
+[Original post on X](<https://x.com/yu_ichi_suzuki/status/2117572812651233780>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seamless-anime-vae-texture-decode-tradeoff>)
+
 <a id="category-reference-character"></a>
 
 ## MiniMax H3 Reference & Character Consistency Examples
@@ -8750,7 +8810,7 @@ Assign identity only to its dedicated board and costume/location only to the sce
 
 [![Character reference and avatar-preview layout from the orbit-to-Gaussian workflow](<https://pbs.twimg.com/amplify_video_thumb/2111330590356361216/img/cI5kyiDwGzwzhJJx.jpg>)](<https://x.com/megyo9/status/2111332732055986217>)
 
-A Colab workflow reconstructs H3 orbit frames with PyCOLMAP and gsplat, then rigs a Gaussian avatar for Three.js playback.
+An H3 orbit-to-Gaussian workflow adds an upscaled-frame test comparing incomplete PyCOLMAP coverage with VGGT camera estimation.
 
 **Model:** MiniMax H3
 
@@ -8758,7 +8818,7 @@ A Colab workflow reconstructs H3 orbit frames with PyCOLMAP and gsplat, then rig
 
 #### How to adapt it
 
-Generate an A-pose orbit, mask and reconstruct the views, then map the splats to a skeleton and inspect near and distant motion.
+Generate and mask an orbit, inspect registered camera coverage before fitting splats, and compare reconstruction after frame upscaling. Missing rear views need fixing before avatar rigging.
 
 **Shared by:** [Ueda](<https://x.com/megyo9>)
 
@@ -9041,6 +9101,76 @@ Inspect the neck and costume boundary during a physical disguise action before s
 **Shared by:** [波風 裏葉](<https://x.com/uraha_namikaze>)
 
 [Original post on X](<https://x.com/uraha_namikaze/status/2113905470935285946>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#physical-disguise-neck-failure-low-resolution>)
+
+<a id="map-shopfront-previs-japanese-signage"></a>
+
+### Map and Shopfront References for Japanese Signage
+
+[![Stacked gray Blender shopfront previs and generated street comparison with Japanese storefront signs](<https://pbs.twimg.com/amplify_video_thumb/2117599729861509120/img/sSD1JrQXwkDBikpp.jpg>)](<https://x.com/boke_ai/status/2117602034967024121>)
+
+A map-based Blender street and shopfront images guide H3 live-action conversion while testing Japanese sign retention.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Build the street layout from a map, supply shopfront images alongside the camera previs, then compare sign text and geometry against those references.
+
+**Shared by:** [絵空事テレビ / AIカワウソ](<https://x.com/boke_ai>)
+
+[Original post on X](<https://x.com/boke_ai/status/2117602034967024121>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#map-shopfront-previs-japanese-signage>)
+
+<a id="gray-gif-motion-sketch-h3-doom-transfer"></a>
+
+### Gray GIF Motion Sketch to H3 Doom Scene
+
+[![Side by side gray hallway GIF and Doom styled game scene](<https://pbs.twimg.com/amplify_video_thumb/2118405386575269888/img/IhQYvdATP4n1FINn.jpg>)](<https://x.com/cocktailpeanut/status/2118408795026043260>)
+
+A crude GPT Image GIF supplies camera and action timing for a 480p four-step H3 Singularity reference-video finish.
+
+**Model:** MiniMax H3 Singularity
+
+#### Input GIF prompt — GPT Image, not H3 · `en`
+
+```text
+Generate a 5-second animated GIF consisting of 10 evenly spaced animation frames. Make it look like a crude gray Blender viewport animation, not cinematic footage. A single continuous shot inside a rectangular hallway with a tiled floor and simple gray walls. The camera slowly advances toward a doorway. A black humanoid mannequin with unusually long arms emerges from behind the doorway. The camera suddenly whips right, falls onto its side, and stops. The mannequin slowly walks toward and past the fallen camera. Maintain consistent 3D geometry, character proportions, doorway placement, and spatial relationships. No cuts, no teleportation, no scene changes, no added props. Focus on exact camera movement, depth, and timing. The animation should play once as a complete sequence, not return to its starting pose.
+```
+
+#### H3 reference-video prompt · `en`
+
+```text
+Transform the reference video into Doom 2 style video game recording. a mancubus monster from the video game doom emerges from a doorway and slowly approaches the camera.  The Mancubus is a grotesque, morbidly obese demon with a tusked face whose forearms are completely replaced by massive cybernetic rocket launchers. The camera suddenly jerks to the right, falls to the floor, and lands sideways. The creature approaches, crouches down, reaches toward the lens, and picks up the gun and takes it away, and walks back behind the door, disappearing.. The viewpoint turns smoothly to left, revealing an impossibly enormous pool of lava stretching endlessly into darkness, repetitive pillars, and hell scape, with grotesque hell sound. Everything should feel unsettlingly real, with authentic analog tape noise, imperfect autofocus, natural handheld movement, eerie fluorescent humming, echoing footsteps, and distant water sounds. Preserve the exact camera movements, character actions, spatial relationships, and sequence of events from the reference video in one continuous, uninterrupted shot, with no cuts, dialogue, music, or jump scares.
+```
+
+#### How to adapt it
+
+Generate a deliberately gray motion draft, extend and merge its GIF segments, then use it as the H3 reference while specifying final appearance and sound.
+
+**Shared by:** [cocktail peanut](<https://x.com/cocktailpeanut>)
+
+[Original post on X](<https://x.com/cocktailpeanut/status/2118408795026043260>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#gray-gif-motion-sketch-h3-doom-transfer>)
+
+<a id="3dgs-timeline-h3-segment-retiming-comparison"></a>
+
+### 3DGS Timeline to H3 with Segment Retiming
+
+[![Labeled composite showing the 3DGS source at lower left and MiniMax H3 Max at lower right](<https://pbs.twimg.com/amplify_video_thumb/2119320473700085760/img/CI5rme1xCMDqfF0m.jpg>)](<https://x.com/aratamadao/status/2119325344188805474>)
+
+A labeled 3DGS comparison uses two 13.44-second H3 clips and local retiming to restore beat-aligned camera events.
+
+**Model:** MiniMax H3 Max
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Export a clean 3DGS timeline without UI, generate reference-driven segments, then retime sections against camera events and musical beats rather than assuming uniform timing.
+
+**Shared by:** [aratama 璞](<https://x.com/aratamadao>)
+
+[Original post on X](<https://x.com/aratamadao/status/2119325344188805474>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#3dgs-timeline-h3-segment-retiming-comparison>)
 
 <a id="category-music-dance"></a>
 
@@ -12572,7 +12702,7 @@ Supply scene intent, reference art and dialogue to the agent, correcting speech 
 
 ### Japanese Dialogue Rephrasing for Pronunciation
 
-A local H3 dialogue workflow replaces a troublesome Japanese verb after kanji and kana spellings both produce reported errors.
+A local H3 dialogue workflow compares kanji, kana and rephrasing, and checks pronunciation errors that Whisper transcription can miss.
 
 **Model:** MiniMax H3
 
@@ -12584,7 +12714,7 @@ A local H3 dialogue workflow replaces a troublesome Japanese verb after kanji an
 
 #### How to adapt it
 
-Test kanji and kana before rewriting a line; confirm the revised meaning is still acceptable and listen to the entire sentence.
+Start with normal kanji, change only misread words to kana, and rephrase stubborn lines. Listen to the result even when Whisper matches the script; normalized transcripts can hide pronunciation errors.
 
 **Shared by:** [akiraxx](<https://x.com/theeakiraxx>)
 
@@ -12629,6 +12759,66 @@ Normalize character dialogue before using it with a start image and H3 audio ref
 **Shared by:** [さいり🥚AI Creator](<https://x.com/sairin_hamumu>)
 
 [Original post on X](<https://x.com/sairin_hamumu/status/2115030269963198594>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#apple-economics-dialogue-prep-j-cut>)
+
+<a id="sam3-audio-unwanted-h3-music-removal"></a>
+
+### SAM3 Audio Removal of Unwanted H3 Music
+
+[![White dog sitting on a snowy path in the original H3 clip](<https://pbs.twimg.com/amplify_video_thumb/2119979171762118656/img/aXouoeYyOKaUwXXh.jpg>)](<https://x.com/_petert/status/2119979192414777522>)
+
+A before-and-after H3 example uses Meta SAM3 Audio to remove unintended background music during postproduction.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep the original audio, separate the unwanted music after generation, then audition both speech or scene sounds and residual artifacts before using the cleaned track.
+
+**Shared by:** [ピーター](<https://x.com/_petert>)
+
+[Original post on X](<https://x.com/_petert/status/2119979192414777522>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#sam3-audio-unwanted-h3-music-removal>)
+
+<a id="silent-inner-thought-visible-acting-dry-voiceover"></a>
+
+### Silent Inner Thought with Separate Dry Voiceover
+
+[![Cafe dialogue shot from the author compilation of inner-thought and spoken-line experiments](<https://pbs.twimg.com/amplify_video_thumb/2119962979735392256/img/I7i7bvcpE8GzTVJ5.jpg>)](<https://x.com/vastxie/status/2119964263033028609>)
+
+Seventeen reported H3 tests replace written inner thoughts with visible acting, then add a separate intimate voiceover.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Describe visible gestures such as stirring coffee, checking a watch and a false smile. Keep inner speech out of H3 instructions and mix a dry voiceover above quieter room ambience.
+
+**Shared by:** [弎水](<https://x.com/vastxie>)
+
+[Original post on X](<https://x.com/vastxie/status/2119964263033028609>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#silent-inner-thought-visible-acting-dry-voiceover>)
+
+<a id="duo-intent-guided-audiovisual-conversation"></a>
+
+### Duo Intent Guided Audiovisual Conversation
+
+[![Duo research architecture diagram showing Intent and Realization modules across audiovisual chunks](<https://raw.githubusercontent.com/inclusionAI/Duo/main/assets/duo-architecture.png>)](<https://github.com/inclusionAI/Duo>)
+
+An H3-derived research system separates participation decisions from audiovisual realization and distinguishes offline from streaming demos.
+
+**Model:** MiniMax H3-derived Duo
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Use the documented offline demo to inspect chunk conditions and committed media history; use the dedicated serving branches when evaluating interruption and streaming behavior. Keep the participation planner separate from audiovisual rendering.
+
+**Shared by:** Duo team / inclusionAI
+
+[Original source](<https://github.com/inclusionAI/Duo>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#duo-intent-guided-audiovisual-conversation>)
 
 <a id="category-motion-graphics"></a>
 
@@ -18234,6 +18424,86 @@ Test a short source first, record host RAM as well as VRAM and separate the text
 **Shared by:** [Phantom｜錬金学総論](<https://x.com/Phantom_202601>)
 
 [Original post on X](<https://x.com/Phantom_202601/status/2117378957322641671>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#tessera-two-gpu-regeneration-boundary-report>)
+
+<a id="original-frame-addguide-three-step-2k-refiner"></a>
+
+### Original Frame AddGuide Three Step 2K Refinement
+
+[![Two stacked robot scene panels labeled 768p MiniMax H3 and 2K Add Guide Open Regenerate 2K](<https://pbs.twimg.com/amplify_video_thumb/2118003880432734208/img/fv6gz4xXR_jGdGAx.jpg>)](<https://x.com/liangkun43/status/2118004243684556851>)
+
+A 768p-to-2K H3 test uses original-frame AddGuide conditioning and an explicit three-step sigma schedule.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Guide the refinement with frames from the original draft; test the reported sigma schedule 0.909375, 0.857143, 0.666667, 0 and compare face, pose and camera drift.
+
+**Shared by:** [Denoche](<https://x.com/liangkun43>)
+
+[Original post on X](<https://x.com/liangkun43/status/2118004243684556851>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#original-frame-addguide-three-step-2k-refiner>)
+
+<a id="live-game-capture-h3-in-scene-television"></a>
+
+### Live Game Capture as H3 Television Reference
+
+[![An anime character lies beside a television in the conversational app demonstration](<https://pbs.twimg.com/amplify_video_thumb/2117929372888043520/img/jcSkzYTnRJM3Y6os.jpg>)](<https://x.com/256tsukiyuu/status/2117930016524968429>)
+
+A conversational character app feeds live game captures into H3 references to display gameplay on a television inside its animated scene.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Capture the external application screen as a changing reference, then check whether its contents remain legible and located on the television across generated segments.
+
+**Shared by:** [二五六月ユウ](<https://x.com/256tsukiyuu>)
+
+[Original post on X](<https://x.com/256tsukiyuu/status/2117930016524968429>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#live-game-capture-h3-in-scene-television>)
+
+<a id="face-mask-noise-draft-audio-2k-refinement"></a>
+
+### Four Route 2K Identity and Detail Comparison
+
+[![H3 2K finishing comparison card showing ReCaVSR latte footage and four mean whole-job times](<https://pbs.twimg.com/amplify_video_thumb/2120981556109926401/img/vMzxd1DLzwDuCccz.jpg>)](<https://x.com/BennyDaBall_OG/status/2120982647166189600>)
+
+Four matched H3 drafts compare 2K regeneration, IC guidance, LTX Restore and ReCaVSR by whole-job time, identity and sharpness.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Run the same drafts through each finishing route, measure whole-job time and face identity, and inspect lip sync separately from sharpness. For regeneration, also test protected face noise and the draft audio.
+
+**Shared by:** [BennyDaBall](<https://x.com/BennyDaBall_OG>)
+
+[Original post on X](<https://x.com/BennyDaBall_OG/status/2120982647166189600>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#face-mask-noise-draft-audio-2k-refinement>)
+
+<a id="dual-strix-halo-usb4-identical-output-test"></a>
+
+### Dual Strix Halo USB4 Identical Output Test
+
+[![Timing card for MiniMax H3 on two AMD Strix Halo nodes over USB4 showing 292.6 seconds](<https://pbs.twimg.com/media/HWW3oWTXEAAGnET.jpg>)](<https://x.com/KireiStudios/status/2118302245083074846>)
+
+Two USB4-linked Strix Halo nodes run H3 with reported bit-identical output while reducing a 5.2-second test from 6.8 to 4.9 minutes.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare one and two nodes with the same inputs and precision; record total time, output equality and the encoder, denoiser and decoder breakdown separately.
+
+**Shared by:** [KireiStudios](<https://x.com/KireiStudios>)
+
+[Original post on X](<https://x.com/KireiStudios/status/2118302245083074846>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#dual-strix-halo-usb4-identical-output-test>)
 
 ## Suggest a prompt
 
