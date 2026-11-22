@@ -5,18 +5,18 @@ A curated collection of MiniMax H3 video prompts and notable creator examples, w
 
 **[Browse the visual gallery](<https://h3vid.app/minimax-h3-prompts>)** · [Open the MiniMax H3 Prompt Generator](<https://h3vid.app/minimax-h3-prompt-generator>)
 
-The collection currently contains **753 verified examples**, with sources reviewed through **2026-11-15**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
+The collection currently contains **765 verified examples**, with sources reviewed through **2026-11-22**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
 
 ## Browse by category
 
-- [Cinematic & camera](<#category-cinematic-camera>) (101)
+- [Cinematic & camera](<#category-cinematic-camera>) (103)
 - [Storyboards & sequences](<#category-storyboard>) (100)
-- [Anime & animation](<#category-anime-animation>) (57)
-- [References & consistency](<#category-reference-character>) (89)
-- [Music videos & dance](<#category-music-dance>) (83)
-- [Dialogue & audio](<#category-dialogue-audio>) (51)
+- [Anime & animation](<#category-anime-animation>) (58)
+- [References & consistency](<#category-reference-character>) (91)
+- [Music videos & dance](<#category-music-dance>) (84)
+- [Dialogue & audio](<#category-dialogue-audio>) (53)
 - [Motion graphics & titles](<#category-motion-graphics>) (41)
-- [ComfyUI & workflows](<#category-workflows>) (231)
+- [ComfyUI & workflows](<#category-workflows>) (235)
 
 <a id="category-cinematic-camera"></a>
 
@@ -2848,6 +2848,44 @@ Try short overlapping FLF chunks and shift each end-frame guide 17 frames forwar
 **Shared by:** [Kentskooking](<https://x.com/kentskooking>)
 
 [Original post on X](<https://x.com/kentskooking/status/2120327451285074041>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#flf-overlapping-latents-seventeen-frame-offset>)
+
+<a id="fight-prompt-subtraction-contact-rules"></a>
+
+### Fight Prompt Subtraction and Contact Rules
+
+[![Two stacked warehouse-fight comparison panels above illustrated commentators](<https://pbs.twimg.com/ext_tw_video_thumb/2122228701836505088/pu/img/HP28Yc32x6VfBG2C.jpg>)](<https://x.com/maru_999_/status/2122228880048345279>)
+
+A paired H3 fight test replaces named move sequences with broad action and keeps explicit contact and opponent-count rules.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare a named-move list against broad action and a lateral camera instruction under the same setup; retain contact targets, exactly five opponents and one or two attackers at a time.
+
+**Shared by:** [Maru999](<https://x.com/maru_999_>)
+
+[Original post on X](<https://x.com/maru_999_/status/2122228880048345279>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#fight-prompt-subtraction-contact-rules>)
+
+<a id="h3-dials-motion-strength-composition-tradeoff"></a>
+
+### H3 Dials Motion Strength and Composition
+
+A Pika H3 Flex test varies a roughly 14KB motion dial from minus two to plus two and reports a large motion-range change.
+
+**Model:** Pika H3 Flex (MiniMax H3)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep prompt, seed and framing fixed while sweeping the motion dial around zero; compare motion amount and composition separately before increasing the strength.
+
+**Shared by:** [こまたろ](<https://x.com/loyal_salvia269>)
+
+[Original post on X](<https://x.com/loyal_salvia269/status/2121942531969782027>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-dials-motion-strength-composition-tradeoff>)
 
 <a id="category-storyboard"></a>
 
@@ -7244,6 +7282,26 @@ Keep the generated latents fixed and compare stock, Sol and Seamless decoders; c
 
 [Original post on X](<https://x.com/yu_ichi_suzuki/status/2117572812651233780>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seamless-anime-vae-texture-decode-tradeoff>)
 
+<a id="h3-fight-reusable-shot-block-library"></a>
+
+### H3 Fight Reusable Shot Block Library
+
+[![Anime fighter above a shattered rocky arena in the maker’s H3 fight-library demo](<https://pbs.twimg.com/amplify_video_thumb/2121938180274573313/img/pt9x1LDoTPsNUq8x.jpg>)](<https://x.com/servasyy_ai/status/2121945482838880421>)
+
+A local H3 fight workflow assembles 188 tested shot blocks with move and failure tables plus a preflight checking script.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Select successful shot blocks for the intended fight structure, replace character and scene bindings, run the supplied checks and inspect continuity before joining the clips.
+
+**Shared by:** [huangserva](<https://x.com/servasyy_ai>)
+
+[Original post on X](<https://x.com/servasyy_ai/status/2121945482838880421>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-fight-reusable-shot-block-library>)
+
 <a id="category-reference-character"></a>
 
 ## MiniMax H3 Reference & Character Consistency Examples
@@ -9172,6 +9230,44 @@ Export a clean 3DGS timeline without UI, generate reference-driven segments, the
 
 [Original post on X](<https://x.com/aratamadao/status/2119325344188805474>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#3dgs-timeline-h3-segment-retiming-comparison>)
 
+<a id="ticket-gate-fixed-parts-motion-state-repair"></a>
+
+### Ticket Gate Fixed Parts and Motion State Repair
+
+A ticket-gate repair combines Blender motion and fixed-part rules, then audits reference numbering and reduces conflicting inputs.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep shape, motion and state roles explicit, verify every numbered reference, then reduce conflicting photos or audio before rerunning. Inspect the main lane and adjacent lanes independently.
+
+**Shared by:** [Phantom｜錬金学総論](<https://x.com/Phantom_202601>)
+
+[Original post on X](<https://x.com/Phantom_202601/status/2124092519155970365>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ticket-gate-fixed-parts-motion-state-repair>)
+
+<a id="cocode-world-paired-proxy-joint-rendering"></a>
+
+### CoCode World Paired Proxy Joint Rendering
+
+[![Two adjacent CoCode-World generated views of stylized characters riding a watercraft at sunset](<https://iapple233.github.io/CCW/assets/media/collections/actor-gta300-011-s2000-generated.webp>)](<https://iapple233.github.io/CCW/>)
+
+An H3 Ref2VA research workflow renders two player views jointly from paired proxies and appearance references on one canvas.
+
+**Model:** MiniMax H3 33B Ref2VA
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep left/right view order identical in proxy clips and appearance references. Compare shared character identity and occlusion across both outputs; detailed environments with coarser character motion avoid overconstraining articulation.
+
+**Shared by:** Qirui Li et al.
+
+[Original source](<https://iapple233.github.io/CCW/>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#cocode-world-paired-proxy-joint-rendering>)
+
 <a id="category-music-dance"></a>
 
 ## MiniMax H3 Music Video & Dance Prompts
@@ -10907,6 +11003,26 @@ Start with stems and timed lyrics, reuse character and location sheets, rebuild 
 **Shared by:** [EchoxStudio](<https://x.com/EchoxStudio>)
 
 [Original post on X](<https://x.com/EchoxStudio/status/2114751628515692637>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#compost-city-rebuilt-aspect-ratio-mv>)
+
+<a id="mv-shot-length-planning-production-log"></a>
+
+### MV Shot Length Planning Production Log
+
+[![Illustrated cat-eared character asleep beside a broom on a pale background in the completed Freehand MV](<https://pbs.twimg.com/amplify_video_thumb/2123103940506222592/img/HGoOb9LfUaA2j3wi.jpg>)](<https://x.com/defmori/status/2123125083015463313>)
+
+Two H3 Max music-video logs compare generated seconds and estimated cost after planning shot lengths and text placement first.
+
+**Model:** MiniMax H3 Max
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Write a text storyboard and estimate clip lengths before creating images. Track generated seconds, image attempts and assembled duration separately, including unused takes.
+
+**Shared by:** [⚡️def](<https://x.com/defmori>)
+
+[Original post on X](<https://x.com/defmori/status/2123125083015463313>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#mv-shot-length-planning-production-log>)
 
 <a id="category-dialogue-audio"></a>
 
@@ -12820,6 +12936,46 @@ Use the documented offline demo to inspect chunk conditions and committed media 
 
 [Original source](<https://github.com/inclusionAI/Duo>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#duo-intent-guided-audiovisual-conversation>)
 
+<a id="audio-refine-frozen-cache-laptop-memory"></a>
+
+### Audio Refine Frozen Cache Memory Tradeoff
+
+[![Close-up of a woman in blue in the author-labeled six-step audio-refined second attachment](<https://pbs.twimg.com/amplify_video_thumb/2122105407376068608/img/kVfxhEC4K5QkbkMd.jpg>)](<https://x.com/EndFolding79421/status/2122113940909867208>)
+
+A six-step audio-refine test disables Frozen Video Cache on a 24GB laptop GPU and reports nearly doubled total render time.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep a matched original and refined dialogue sample; measure peak memory and total time with the cache setting recorded, treating video upscaling as a separate workload.
+
+**Shared by:** [FoldingEnd A.I.](<https://x.com/EndFolding79421>)
+
+[Original post on X](<https://x.com/EndFolding79421/status/2122113940909867208>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#audio-refine-frozen-cache-laptop-memory>)
+
+<a id="translated-dubbing-mouth-only-h3-redraw"></a>
+
+### Translated Dubbing with Mouth Only Redraw
+
+[![ComfyUI tutorial’s ORIGINAL ENGLISH baseline: a woman in a cafe before mouth-only translated dubbing](<https://pbs.twimg.com/amplify_video_thumb/2123891094807351296/img/LqYBkPUZuHhioWV2.jpg>)](<https://x.com/ComfyUI/status/2123891357936980147>)
+
+A ComfyUI dubbing tutorial fits translated cloned speech to a filmed take and uses an H3 mouth mask to retain the surrounding footage.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Isolate and transcribe the original voice, translate within its timing, synthesize the new track, then build a mouth-only landmark mask and compare the edited lips with the untouched footage.
+
+**Shared by:** [ComfyUI](<https://x.com/ComfyUI>)
+
+[Original post on X](<https://x.com/ComfyUI/status/2123891357936980147>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#translated-dubbing-mouth-only-h3-redraw>)
+
 <a id="category-motion-graphics"></a>
 
 ## MiniMax H3 Motion Graphics & Title Examples
@@ -14532,9 +14688,11 @@ Hold references, seed and generation settings constant while comparing motion an
 
 <a id="native-r2v-latent-upscale-workflow"></a>
 
-### Native R2V Latent Upscale Workflow
+### Native R2V with SAM3D Motion References
 
-An H3 R2V workflow update replaces VHS video nodes with native input/output and exposes latent-upscale step control.
+[![Labeled input dancers, SAM3D body reconstruction and H3 poolside output comparison](<https://pbs.twimg.com/amplify_video_thumb/2122219301235249152/img/ToeeoSLGTyzY6nWB.jpg>)](<https://x.com/javawock7618/status/2122223541882105947>)
+
+An H3 R2V workflow adds multi-person SAM3D Body detection and routes its detection video as a reference rather than ControlNet.
 
 **Model:** MiniMax H3
 
@@ -14542,11 +14700,11 @@ An H3 R2V workflow update replaces VHS video nodes with native input/output and 
 
 #### How to adapt it
 
-Verify native video-node compatibility, then vary latent-upscale steps while keeping the reference clip fixed.
+Generate and inspect a multi-person SAM3D motion guide, route it as a reference video, then compare character and motion retention. Keep native video-node and latent-upscale settings recorded.
 
 **Shared by:** [ジャヴァノ🍀ボカロP@初音ミク「w/39」10/12アルバムリリース](<https://x.com/javawock7618>)
 
-[Original post on X](<https://x.com/javawock7618/status/2106193685704839567>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#native-r2v-latent-upscale-workflow>)
+[Original post on X](<https://x.com/javawock7618/status/2122223541882105947>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#native-r2v-latent-upscale-workflow>)
 
 <a id="joined-scene-color-drift-ae-repair"></a>
 
@@ -18213,11 +18371,11 @@ Reuse a common endpoint image, align scale and brightness, then apply a short di
 
 <a id="radeon-9060xt-sdcpp-vulkan-limitations"></a>
 
-### Radeon RX 9060 XT sd.cpp Vulkan Limitations
+### Radeon RX 9060 XT Vulkan and ROCm Retest
 
-[![sd.cpp interface and paired anime previews in a desktop screenshot](<https://pbs.twimg.com/media/HVZ46aXaIAAklxw.jpg>)](<https://x.com/MetantanPower/status/2114013100332773571>)
+[![Earlier sd.cpp Vulkan desktop screenshot and anime previews; the later ROCm retest has no attached media](<https://pbs.twimg.com/media/HVZ46aXaIAAklxw.jpg>)](<https://x.com/MetantanPower/status/2123054393688027339>)
 
-A Radeon RX 9060 XT test reports H3 video generation through sd.cpp Vulkan with size, duration, speed and blur limitations.
+A follow-up sd.cpp RX 9060 XT test succeeds on ROCm at 512², three seconds and twenty steps after earlier Vulkan limits.
 
 **Model:** MiniMax H3
 
@@ -18225,11 +18383,11 @@ A Radeon RX 9060 XT test reports H3 video generation through sd.cpp Vulkan with 
 
 #### How to adapt it
 
-Start with a short low-resolution sample on Vulkan and record actual dimensions, duration and runtime before scaling up.
+Begin with the smallest compatible model files and a three-second 512×512 test; record backend and LoRA compatibility before increasing duration or resolution.
 
 **Shared by:** [みーたんたん＠taitanpower](<https://x.com/MetantanPower>)
 
-[Original post on X](<https://x.com/MetantanPower/status/2114013100332773571>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#radeon-9060xt-sdcpp-vulkan-limitations>)
+[Original post on X](<https://x.com/MetantanPower/status/2123054393688027339>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#radeon-9060xt-sdcpp-vulkan-limitations>)
 
 <a id="four-spark-llm-comfyui-memory-sharing"></a>
 
@@ -18504,6 +18662,84 @@ Compare one and two nodes with the same inputs and precision; record total time,
 **Shared by:** [KireiStudios](<https://x.com/KireiStudios>)
 
 [Original post on X](<https://x.com/KireiStudios/status/2118302245083074846>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#dual-strix-halo-usb4-identical-output-test>)
+
+<a id="sd-cpp-four-b-text-encoder-connector"></a>
+
+### SD CPP Four Billion Parameter Encoder Swap
+
+[![sd.cpp H3 Ref2VA model controls with the Qwen3-VL 4B encoder and required connector highlighted](<https://pbs.twimg.com/media/HXPsCVLbcAAsYDE.jpg>)](<https://x.com/MetantanPower/status/2122311505396023644>)
+
+An sd.cpp H3 test replaces the 32B text encoder with Qwen3-VL 4B plus a connector, reporting a 2.56GB Q4 package.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Pair the 4B encoder with its required connector; verify reference vision-tower requirements separately and compare prompt adherence before reducing memory.
+
+**Shared by:** [みーたんたん＠taitanpower](<https://x.com/MetantanPower>)
+
+[Original post on X](<https://x.com/MetantanPower/status/2122311505396023644>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#sd-cpp-four-b-text-encoder-connector>)
+
+<a id="rediverse-distilled-video-seed-diversity"></a>
+
+### ReDiverse Distilled Video Seed Diversity
+
+ReDiverse studies diversity loss in distilled H3-family video models and offers LoRA alignment or training-free activation steering.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare multiple seeds under one prompt before and after the method; distinguish LoRA fitting from teacher-direction steering and evaluate diversity separately from visual quality.
+
+**Shared by:** [Özgür Kara](<https://x.com/ozgurkara99>)
+
+[Original post on X](<https://x.com/ozgurkara99/status/2122411923111358657>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#rediverse-distilled-video-seed-diversity>)
+
+<a id="comfy-native-vae-fp16-accumulation-int8"></a>
+
+### Native VAE FP16 Accumulation and INT8 Timing
+
+[![ComfyUI RTX 5090 chart comparing H3 VAE encode and decode times before and after the kernel update](<https://pbs.twimg.com/media/HXSUs1waMAA1Lhv.jpg>)](<https://x.com/ComfyDevs/status/2122484919725375494>)
+
+ComfyUI compares H3 VAE kernels, FP16 accumulation and INT8 decoding on 129 frames, reporting a 24.3-to-12.7-second round trip.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Measure encode and decode separately after updating ComfyUI; compare default accumulation, --fast fp16_accumulation and the INT8 VAE before timing the full video job.
+
+**Shared by:** [ComfyDevs](<https://x.com/ComfyDevs>)
+
+[Original post on X](<https://x.com/ComfyDevs/status/2122484919725375494>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#comfy-native-vae-fp16-accumulation-int8>)
+
+<a id="pi-h3-dwd-base-two-step-comparison"></a>
+
+### Pi H3 DWD Base and Two Step Comparison
+
+[![Labeled skeleton-at-computer comparison: H3 Base twenty-five steps on the left and pi-H3 DWD two steps on the right](<https://pbs.twimg.com/amplify_video_thumb/2124323946631970816/img/P9HslITqw97OetMb.jpg>)](<https://x.com/DeepForest_Inc/status/2124325277966967199>)
+
+An RTX 5090 comparison tests five-second H3 Base and pi-H3 DWD, pairing a large timing reduction with softer fine detail.
+
+**Model:** MiniMax H3 / pi-H3 DWD
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare Base and two- or four-step DWD with the same scene and dimensions. Inspect fine detail and motion before using fast drafts, recording attention backend and full elapsed time.
+
+**Shared by:** [🟢DeepForest\_Studio\_AI🟢](<https://x.com/DeepForest_Inc>)
+
+[Original post on X](<https://x.com/DeepForest_Inc/status/2124325277966967199>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pi-h3-dwd-base-two-step-comparison>)
 
 ## Suggest a prompt
 
