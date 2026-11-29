@@ -5,18 +5,18 @@ A curated collection of MiniMax H3 video prompts and notable creator examples, w
 
 **[Browse the visual gallery](<https://h3vid.app/minimax-h3-prompts>)** · [Open the MiniMax H3 Prompt Generator](<https://h3vid.app/minimax-h3-prompt-generator>)
 
-The collection currently contains **765 verified examples**, with sources reviewed through **2026-11-22**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
+The collection currently contains **771 verified examples**, with sources reviewed through **2026-11-29**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
 
 ## Browse by category
 
 - [Cinematic & camera](<#category-cinematic-camera>) (103)
 - [Storyboards & sequences](<#category-storyboard>) (100)
 - [Anime & animation](<#category-anime-animation>) (58)
-- [References & consistency](<#category-reference-character>) (91)
+- [References & consistency](<#category-reference-character>) (92)
 - [Music videos & dance](<#category-music-dance>) (84)
-- [Dialogue & audio](<#category-dialogue-audio>) (53)
-- [Motion graphics & titles](<#category-motion-graphics>) (41)
-- [ComfyUI & workflows](<#category-workflows>) (235)
+- [Dialogue & audio](<#category-dialogue-audio>) (54)
+- [Motion graphics & titles](<#category-motion-graphics>) (42)
+- [ComfyUI & workflows](<#category-workflows>) (238)
 
 <a id="category-cinematic-camera"></a>
 
@@ -9268,6 +9268,26 @@ Keep left/right view order identical in proxy clips and appearance references. C
 
 [Original source](<https://iapple233.github.io/CCW/>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#cocode-world-paired-proxy-joint-rendering>)
 
+<a id="soft-depth-edges-body-shape-transfer"></a>
+
+### Soft Depth Edges for Character Body Shape
+
+[![Labeled sharp-versus-soft depth comparison with source silhouettes above and H3 cafe character results below](<https://pbs.twimg.com/amplify_video_thumb/2126108278321213440/img/cJGuSJw-WffNQevA.jpg>)](<https://x.com/normiegeon/status/2126108299779355041>)
+
+A depth-reference comparison softens the source silhouette to reduce inherited body shape while retaining motion and composition.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare a sharp depth guide with a softened outline using the same character and scene references. Inspect body shape and costume separately from motion; do not assume detailed geometry is always the best character-transfer guide.
+
+**Shared by:** [Andan](<https://x.com/normiegeon>)
+
+[Original post on X](<https://x.com/normiegeon/status/2126108299779355041>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#soft-depth-edges-body-shape-transfer>)
+
 <a id="category-music-dance"></a>
 
 ## MiniMax H3 Music Video & Dance Prompts
@@ -12976,6 +12996,61 @@ Isolate and transcribe the original voice, translate within its timing, synthesi
 
 [Original post on X](<https://x.com/ComfyUI/status/2123891357936980147>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#translated-dubbing-mouth-only-h3-redraw>)
 
+<a id="tts-latent-japanese-intonation-repair"></a>
+
+### TTS Latent Intonation Repair in the H3 Voice
+
+[![Edited anime title card introducing a three-stage Japanese intonation repair comparison](<https://pbs.twimg.com/amplify_video_thumb/2126638128094117888/img/cqzqLjof9Dl3TCxg.jpg>)](<https://x.com/yu_ichi_suzuki/status/2126638180485222498>)
+
+A three-stage Japanese speech example uses correct TTS rhythm and a noisy H3 audio redraw to repair intonation without simply replacing the voice.
+
+**Model:** MiniMax H3 (Ref2VA with distilled LoRA)
+
+#### Author workflow instructions for a coding agent — not a direct H3 prompt · `ja`
+
+```text
+▼やっていること
+読みが正しい音（TTS）を H3 の音声 latent に入れ、ノイズを足して途中から作り直させます。読みは入れた音から残り、声は H3 が自分の声に描き直します。
+声の見本を latent にして置く方法や、音を参照に渡すだけの方法も試しましたが、読みを直す目的ではこのやり方のほうが安定しそうです（まだセリフ 3 つでの印象です）。
+
+▼AI（Claude Code など）にそのまま渡せるプロンプト
+ComfyUI の MiniMax H3 で、日本語のイントネーションがおかしいセリフを、声を変えずに読みだけ直すワークフローを組んで実行してください。
+
+前提
+・声つきの動画を作れる H3 のワークフローが、すでに動いていること。確認したのは参照ありのワークフローだが、T2V・I2V でも同じ組み方でできるはず。モデルの種類、量子化、ステップ数、LoRA の有無は今のままでよい
+・まず今のワークフローを読み、サンプラー、sigma の並び、映像と音声の latent がどのノードを通っているかを確かめてから組む
+
+手順
+1. 直したいセリフを、アクセントが正しい TTS（Irodori TTS など）で読ませた音声を用意する。TTS に声の見本を渡せるなら、同じキャラのセリフを 10〜20 秒ほど渡すと寄りやすい
+2. 各音声の前後の無音を切り、動画の尺と同じ長さの 1 本の音声に並べる（H3 の音声 VAE が受ける形式に合わせる。手元では 32kHz ステレオ）。並べた開始時刻を控える
+3. H3 のプロンプトの中のセリフの時刻を、2 の開始時刻に合わせる
+4. 今のワークフローのまま、普通に最後まで生成する
+5. 4 の出力 latent を、映像の latent と音声の latent に分ける（MiniMaxH3GuideSplitAVLatent）
+6. 2 の音声を、H3 の音声 VAE で latent にする（VAEEncodeAudio）
+7. 「5 の映像の latent」と「6 の音声の latent」を 1 つに組む（MiniMaxH3GuidePackAVLatent）
+8. 7 を出発点にして、同じモデル・同じ条件づけ・同じサンプラーでもう一度サンプリングする。ただし sigma は途中から始める。今の sigma の並びのうち、映像で 0.73 前後から 0 までの後ろの部分だけを使う（例：0.727, 0.571, 0.333, 0）。ノイズは 4 とは別の seed の新しいノイズを使う
+9. 8 の出力を映像と音声に分け、それぞれ VAE で戻して 1 本の動画にする
+
+注意
+・8 では必ずノイズを足して始めること。ノイズなしで途中の sigma から続けると、絵も音も崩れる
+・始まりの sigma は映像で 0.73 前後が目安。高くするほど H3 の元の読みに戻る（手元では 0.85 で語によって戻り、0.92 以上でほぼ戻った）。0.73 より低い値は試していないが、低くしすぎると TTS の声が残るはず
+・音声に映像と別の shift をかけている場合、音声の実際の強さは映像の値より低くなる（手元では映像 0.73 が音声で約 0.40）
+・声の見本を参照に入れているワークフローなら、8 でもそのまま入れておく
+・読みが直ったかは数値では測りにくい。強さを 2〜3 通り作って、聞いて選ぶ
+・ノード名は ComfyUI の版によって違うことがある。見つからない時は、同じ働きのノードを探す
+
+▼参考：手元の環境
+RTX 5090、参照ありの H3（Ref2VA）＋6 段の蒸留 LoRA、縦 480×864・8 秒。普通の生成と描き直しを続けて約 67 秒。絵の最初の 1 枚は MiniMax-H3-Image、動画は Pixel Lens でドット絵にして After Effects で仕上げています。
+```
+
+#### How to adapt it
+
+Align correctly accented TTS to the clip and dialogue timestamps. Encode TTS audio, pack it with the generated video latent, then resample the trailing sigma range with fresh noise. Compare several strengths by listening; retain the same voice reference through the redraw.
+
+**Shared by:** [鈴木憂一 | Highdrama](<https://x.com/yu_ichi_suzuki>)
+
+[Original post on X](<https://x.com/yu_ichi_suzuki/status/2126638180485222498>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#tts-latent-japanese-intonation-repair>)
+
 <a id="category-motion-graphics"></a>
 
 ## MiniMax H3 Motion Graphics & Title Examples
@@ -14007,6 +14082,26 @@ Plan the character’s occlusion against the frame bars, then coordinate the Pyt
 **Shared by:** [aicreataro](<https://x.com/aicreataro>)
 
 [Original post on X](<https://x.com/aicreataro/status/2115779275832136052>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#python-letterbox-as-physical-scene>)
+
+<a id="cockpit-hud-feature-tracking-composite"></a>
+
+### Cockpit HUD with Feature Tracking and Reflections
+
+[![Stacked cockpit plate before and after coded HUD/audio compositing; both opening panels show dark instrument glass](<https://pbs.twimg.com/amplify_video_thumb/2124921228180037632/img/uYvR3DQ7gufGQ2IO.jpg>)](<https://x.com/hii_studio_jp/status/2124983431578980426>)
+
+A blank-screen H3 cockpit plate gains timed HUD graphics through edge tracking, hand masks and restored glass reflections.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Generate matching start/end frames with dark instrument glass, then track frame-edge features with Lucas–Kanade instead of detecting dark panels. Mask entering hands, add the original glass light over the HUD and reflect a flipped, blurred windshield view. Time graphics from measured plate events.
+
+**Shared by:** [Hii Studio | AI × 個人開発](<https://x.com/hii_studio_jp>)
+
+[Original post on X](<https://x.com/hii_studio_jp/status/2124983431578980426>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#cockpit-hud-feature-tracking-composite>)
 
 <a id="category-workflows"></a>
 
@@ -15059,23 +15154,23 @@ Build reusable cast and prop records, then vary locations and shot plans within 
 
 <a id="seven-second-pdmd-audio-pipeline"></a>
 
-### Seven Second PDMD Audio Pipeline
+### Single RTX 5090 Resident Model Reply Pipeline
 
-[![Seven Second PDMD Audio Pipeline video preview](<https://pbs.twimg.com/amplify_video_thumb/2106917012538904576/img/eiXZ9Gt9-5nFOGXA.jpg>)](<https://x.com/yu_ichi_suzuki/status/2106917085565813230>)
+[![Edited pi-H3 teaser card with an anime presenter; the opening is not a timed generated reply](<https://pbs.twimg.com/amplify_video_thumb/2124744595330551808/img/0eKYks37Q-NzD0d5.jpg>)](<https://x.com/yu_ichi_suzuki/status/2124744626485780825>)
 
-A 5090 and three Spark-compatible systems pipeline seven-second voiced clips, using Irodori audio as the H3 guide.
+A scripted H3 reply demo keeps the model and text encoder resident, trading precision and resolution for short response latency.
 
-**Model:** MiniMax H3
+**Model:** MiniMax H3 (pi-H3 2-step)
 
 *The creator did not publish the full prompt for this example.*
 
 #### How to adapt it
 
-Separate video generation from pre/post-processing, convert prepared TTS to an audio latent guide and retain the original TTS for playback.
+Keep the H3 model and text encoder resident; cache shared prompt prefixes per image set, reuse a prepared voice latent and measure comment-to-playback latency separately from generation. Check three steps when line stability matters.
 
 **Shared by:** [鈴木憂一 | Highdrama](<https://x.com/yu_ichi_suzuki>)
 
-[Original post on X](<https://x.com/yu_ichi_suzuki/status/2106917085565813230>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seven-second-pdmd-audio-pipeline>)
+[Original post on X](<https://x.com/yu_ichi_suzuki/status/2124744626485780825>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seven-second-pdmd-audio-pipeline>)
 
 <a id="eight-gb-melting-output-test"></a>
 
@@ -18467,23 +18562,23 @@ Recover motion from source footage, inspect the retargeted 3D render and camera 
 
 <a id="5090-five-speedups-warm-median-study"></a>
 
-### RTX 5090 Five Speedups Warm Median Study
+### RTX 5090 Prompt Switch and Encoding Speed Study
 
-[![Stock H3 diner lane in a labeled RTX 5090 comparison, showing 129 seconds and the median of four warm runs](<https://pbs.twimg.com/amplify_video_thumb/2114481682078208000/img/gAdurb10AmG1J-uZ.jpg>)](<https://x.com/BennyDaBall_OG/status/2114482374448980275>)
+[![Labeled diner comparison card: pi-H3 on HyperFlow Flash NVFP4, warm repeat with prompt already encoded, showing 4.67 seconds](<https://pbs.twimg.com/amplify_video_thumb/2124947046469672960/img/RyStk6ciZePpFQqC.jpg>)](<https://x.com/BennyDaBall_OG/status/2124949069751832916>)
 
-A five-second diner study compares stock H3 and acceleration stacks using warm-run medians, with separate motion and scoring caveats.
+A same-seed H3 study separates warm repeats, changed prompts and MP4 saving to expose model residency gains and dialogue tradeoffs.
 
-**Model:** MiniMax H3
+**Model:** MiniMax H3 / HyperFlow H3 Flash + pi-H3
 
 *The creator did not publish the full prompt for this example.*
 
 #### How to adapt it
 
-Hold scene, seeds and resolution fixed; exclude warm-up, time four runs per lane and inspect motion and speech separately from still-frame VLM scores.
+Time warm repeats and changed prompts separately; keep model and encoder on the GPU and compare NVENC with CPU saving. Test spoken words independently before adopting a remapped pi-H3/HyperFlow workflow.
 
 **Shared by:** [BennyDaBall](<https://x.com/BennyDaBall_OG>)
 
-[Original post on X](<https://x.com/BennyDaBall_OG/status/2114482374448980275>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#5090-five-speedups-warm-median-study>)
+[Original post on X](<https://x.com/BennyDaBall_OG/status/2124949069751832916>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#5090-five-speedups-warm-median-study>)
 
 <a id="h3-street-camera-solve-vrm-composite"></a>
 
@@ -18735,11 +18830,71 @@ An RTX 5090 comparison tests five-second H3 Base and pi-H3 DWD, pairing a large 
 
 #### How to adapt it
 
-Compare Base and two- or four-step DWD with the same scene and dimensions. Inspect fine detail and motion before using fast drafts, recording attention backend and full elapsed time.
+Compare Base and DWD with matched scenes, dimensions and attention precision. Recheck older INT8 Sol-Attn results with the author-recommended Spark or Kijai BF16 Sol-Attn workflow; inspect fine detail, motion and full elapsed time.
 
 **Shared by:** [🟢DeepForest\_Studio\_AI🟢](<https://x.com/DeepForest_Inc>)
 
 [Original post on X](<https://x.com/DeepForest_Inc/status/2124325277966967199>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pi-h3-dwd-base-two-step-comparison>)
+
+<a id="multi-round-vae-audio-video-reconstruction"></a>
+
+### Multi Round VAE Audio and Video Reconstruction
+
+[![Lovart H3-MT-VAE title card introducing a multi-round video and audio reconstruction comparison](<https://pbs.twimg.com/amplify_video_thumb/2124915456264065024/img/1kYiEniwfkUcQPH2.jpg>)](<https://x.com/Haofan_Wang/status/2124915612984213710>)
+
+A ten-round H3 reconstruction study tests cumulative video and audio loss separately from repeated MP4 exports and editing changes.
+
+**Model:** MiniMax H3 (H3-MT-VAE)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Test repeated VAE round trips in memory before changing the editing model. Preserve H3 preprocessing and latent normalization; inspect audio separately at early and later rounds, and avoid exporting MP4 between rounds when isolating codec loss.
+
+**Shared by:** [Frank (Haofan) Wang](<https://x.com/Haofan_Wang>)
+
+[Original post on X](<https://x.com/Haofan_Wang/status/2124915612984213710>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#multi-round-vae-audio-video-reconstruction>)
+
+<a id="platos-key-linear-encoder-calibration"></a>
+
+### Platos Key Linear Encoder Calibration
+
+[![Platos Key explainer card comparing the native Qwen3-VL-32B conditioning space with replacement text encoders](<https://pbs.twimg.com/amplify_video_thumb/2126024762010841088/img/NXIlVHhiDBhFZimA.jpg>)](<https://x.com/Alissonerdx/status/2126024817573011490>)
+
+An H3 encoder swap uses calibrated linear keys, with later trained variants exposing speech and tokenizer alignment tradeoffs.
+
+**Model:** MiniMax H3 (Platos Key text encoder adapters)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare a pure Ridge key with the matching trained pk_lora variant; log donor encoder, key version and tokenizer family. Test spoken lines and multi-shot timing separately from hidden-state alignment.
+
+**Shared by:** [NRDX](<https://x.com/Alissonerdx>)
+
+[Original post on X](<https://x.com/Alissonerdx/status/2126024817573011490>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#platos-key-linear-encoder-calibration>)
+
+<a id="seven-seed-logo-stability-sampler-tradeoff"></a>
+
+### Seven Seed Logo Stability Sampler Tradeoff
+
+[![Seven-seed sampler comparison sheet with shirt crops at one to four seconds, reporting 3/7 versus 0/7 changes and 24 versus 82 seconds](<https://pbs.twimg.com/media/HYPpetybsAAnG8V.jpg>)](<https://x.com/mmm_tech/status/2126800240900780116>)
+
+A seven-pair pi-H3 test weighs fewer mid-clip shirt-pattern changes against longer sampling and a shift toward simpler bold lettering.
+
+**Model:** MiniMax H3 (pi-H3 2-step)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare sampler off/on with matched prompts and actual seeds across several clips. Inspect both mid-clip changes and whether the sampler simplifies the requested design; measure added runtime separately. Treat blur cleanup and logo identity as different targets.
+
+**Shared by:** [みみみ](<https://x.com/mmm_tech>)
+
+[Original post on X](<https://x.com/mmm_tech/status/2126800240900780116>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seven-seed-logo-stability-sampler-tradeoff>)
 
 ## Suggest a prompt
 
