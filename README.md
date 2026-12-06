@@ -5,18 +5,18 @@ A curated collection of MiniMax H3 video prompts and notable creator examples, w
 
 **[Browse the visual gallery](<https://h3vid.app/minimax-h3-prompts>)** · [Open the MiniMax H3 Prompt Generator](<https://h3vid.app/minimax-h3-prompt-generator>)
 
-The collection currently contains **771 verified examples**, with sources reviewed through **2026-11-29**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
+The collection currently contains **786 verified examples**, with sources reviewed through **2026-12-06**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
 
 ## Browse by category
 
-- [Cinematic & camera](<#category-cinematic-camera>) (103)
+- [Cinematic & camera](<#category-cinematic-camera>) (105)
 - [Storyboards & sequences](<#category-storyboard>) (100)
-- [Anime & animation](<#category-anime-animation>) (58)
-- [References & consistency](<#category-reference-character>) (92)
-- [Music videos & dance](<#category-music-dance>) (84)
-- [Dialogue & audio](<#category-dialogue-audio>) (54)
+- [Anime & animation](<#category-anime-animation>) (59)
+- [References & consistency](<#category-reference-character>) (93)
+- [Music videos & dance](<#category-music-dance>) (86)
+- [Dialogue & audio](<#category-dialogue-audio>) (56)
 - [Motion graphics & titles](<#category-motion-graphics>) (42)
-- [ComfyUI & workflows](<#category-workflows>) (238)
+- [ComfyUI & workflows](<#category-workflows>) (245)
 
 <a id="category-cinematic-camera"></a>
 
@@ -2886,6 +2886,46 @@ Keep prompt, seed and framing fixed while sweeping the motion dial around zero; 
 **Shared by:** [こまたろ](<https://x.com/loyal_salvia269>)
 
 [Original post on X](<https://x.com/loyal_salvia269/status/2121942531969782027>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-dials-motion-strength-composition-tradeoff>)
+
+<a id="threejs-proxy-control-comparison"></a>
+
+### Three.js Proxy Control Comparison
+
+[![Four labeled panels comparing Three.js proxies and H3 outputs for a dolly zoom and five crossing performers](<https://pbs.twimg.com/amplify_video_thumb/2127595068144152576/img/tXXQqWaIZoFvqd17.jpg>)](<https://x.com/superfang119/status/2127596145400787132>)
+
+Five labeled H3 comparisons use editable 3D proxies to test a dolly zoom, crossing performers, wireframes, restyling and local edits.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Use the 3D proxy to specify camera motion and give crossing performers distinct placeholders. Review source and output side by side. For hard surfaces, compare white-on-black wireframes with clay previews when the proxy’s shading leaks into the output.
+
+**Shared by:** [@superfang119](<https://x.com/superfang119>)
+
+[Original post on X](<https://x.com/superfang119/status/2127596145400787132>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#threejs-proxy-control-comparison>)
+
+<a id="five-keyframe-one-take-loop-cut-repair"></a>
+
+### Five-Keyframe Loop Cut Repair
+
+[![Continuous-city loop preview with an inverted city bending above a wet boulevard](<https://pbs.twimg.com/ext_tw_video_thumb/2127908111004606464/pu/img/Mr_a4V74eXSvNx8T.jpg>)](<https://x.com/hAru_mAki_ch/status/2127908222489264542>)
+
+A pi-H3 city loop replaces shot headers with one-take direction and lengthens segments, then checks consecutive frame differences.
+
+**Model:** MiniMax H3 (pi-H3)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+For a continuous move between keyframes, describe a single unbroken camera path and leave time for travel. Inspect consecutive frame differences and collect frames around spikes to see whether a cut or dissolve slipped in.
+
+**Shared by:** [@hAru\_mAki\_ch](<https://x.com/hAru_mAki_ch>)
+
+[Original post on X](<https://x.com/hAru_mAki_ch/status/2127908222489264542>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#five-keyframe-one-take-loop-cut-repair>)
 
 <a id="category-storyboard"></a>
 
@@ -7302,6 +7342,26 @@ Select successful shot blocks for the intended fight structure, replace characte
 
 [Original post on X](<https://x.com/servasyy_ai/status/2121945482838880421>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-fight-reusable-shot-block-library>)
 
+<a id="game-motion-first-frame-effect-headroom"></a>
+
+### First-Frame Headroom for Game Motion Effects
+
+[![In-development strategy game map, shown as a presentation of the downstream motion workflow](<https://pbs.twimg.com/amplify_video_thumb/2127771016193871873/img/ZLjpfpJolS3s1b3P.jpg>)](<https://x.com/souhiro_meem_ch/status/2127779777516102088>)
+
+A game prototype places a smaller character on a 1920×1080 first frame so H3 attack effects have space before motion-editor import.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Put the character on a larger canvas with free space around the planned attack effect. Generate each move from that framed still, then inspect crop and timing in the game motion editor.
+
+**Shared by:** [@souhiro\_meem\_ch](<https://x.com/souhiro_meem_ch>)
+
+[Original post on X](<https://x.com/souhiro_meem_ch/status/2127779777516102088>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#game-motion-first-frame-effect-headroom>)
+
 <a id="category-reference-character"></a>
 
 ## MiniMax H3 Reference & Character Consistency Examples
@@ -9288,6 +9348,26 @@ Compare a sharp depth guide with a softened outline using the same character and
 
 [Original post on X](<https://x.com/normiegeon/status/2126108299779355041>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#soft-depth-edges-body-shape-transfer>)
 
+<a id="ref2va-whole-frame-woodblock-style-test"></a>
+
+### Whole-Frame Ref2VA Style Transfer Test
+
+[![Woodblock and ink references alongside labeled TurboFusion and stock Ref2VA render panels](<https://pbs.twimg.com/amplify_video_thumb/2127565618668765184/img/1RTzw7iRn3yBv5kh.jpg>)](<https://x.com/plasm0/status/2127566106759979435>)
+
+An H3 LoRA trial compares line-based and painterly style references and shows how prompt wording pulls the subject into the style.
+
+**Model:** MiniMax H3 Ref2VA (Style Transfer LoRA)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Name the subject explicitly in the whole-frame style instruction. Describe the setting, desired sign text and dialogue as well as the style. Compare a line-based reference with a painterly one before committing to a batch.
+
+**Shared by:** [@plasm0](<https://x.com/plasm0>)
+
+[Original post on X](<https://x.com/plasm0/status/2127566106759979435>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ref2va-whole-frame-woodblock-style-test>)
+
 <a id="category-music-dance"></a>
 
 ## MiniMax H3 Music Video & Dance Prompts
@@ -11043,6 +11123,46 @@ Write a text storyboard and estimate clip lengths before creating images. Track 
 **Shared by:** [⚡️def](<https://x.com/defmori>)
 
 [Original post on X](<https://x.com/defmori/status/2123125083015463313>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#mv-shot-length-planning-production-log>)
+
+<a id="yue2-pih3-song-length-anime-opening"></a>
+
+### Song-Length Anime Opening from One Image
+
+[![Anime opening preview of a schoolgirl among white flowers against an autumn mountain landscape](<https://pbs.twimg.com/amplify_video_thumb/2126950329556348928/img/Pb1e_ZKU5ii9hNCZ.jpg>)](<https://x.com/sep_is_heim/status/2126950980403208329>)
+
+A ComfyUI node turns one character image, lyrics and a music brief into a twelve-shot anime opening timed to the generated song.
+
+**Model:** MiniMax H3 (pi-H3)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Supply one character image plus lyrics and a musical direction. Produce the song with YuE2, generate the anime cuts with pi-H3 and match the edit to the song duration. Review the randomized backgrounds and staging across all twelve cuts.
+
+**Shared by:** [@sep\_is\_heim](<https://x.com/sep_is_heim>)
+
+[Original post on X](<https://x.com/sep_is_heim/status/2126950980403208329>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#yue2-pih3-song-length-anime-opening>)
+
+<a id="reedit-lipsync-against-original-song"></a>
+
+### Check Lip Sync Against the Original Song
+
+[![Labeled Renoise comparison with a singing character, MAGI-2 above and MiniMax H3 below](<https://pbs.twimg.com/amplify_video_thumb/2129043701033041920/img/wQtVp3xiKx6X0fDy.jpg>)](<https://x.com/Naonekozamurai/status/2129043776966643885>)
+
+A Renoise comparison tests whether lip movements stay aligned when each generated singing clip is played with the original song.
+
+**Model:** MiniMax H3 (compared with MAGI-2)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep the production song as a separate track. Audition each result with its delivered audio and again with the unchanged master. Compare syllable timing at the same offset before selecting a take.
+
+**Shared by:** [@Naonekozamurai](<https://x.com/Naonekozamurai>)
+
+[Original post on X](<https://x.com/Naonekozamurai/status/2129043776966643885>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#reedit-lipsync-against-original-song>)
 
 <a id="category-dialogue-audio"></a>
 
@@ -13050,6 +13170,44 @@ Align correctly accented TTS to the clip and dialogue timestamps. Encode TTS aud
 **Shared by:** [鈴木憂一 | Highdrama](<https://x.com/yu_ichi_suzuki>)
 
 [Original post on X](<https://x.com/yu_ichi_suzuki/status/2126638180485222498>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#tts-latent-japanese-intonation-repair>)
+
+<a id="h3-export-fps-audio-duration-sync"></a>
+
+### Preserve Audio Sync When Lowering Export FPS
+
+An H3 export test shows that changing Save Video FPS can stretch video timing while leaving the audio duration fixed.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Check stream durations before lowering frame rate. Re-encode with frame dropping or resampling that preserves playback duration and verify audio sync through the final beat or line.
+
+**Shared by:** [@su3060lab](<https://x.com/su3060lab>)
+
+[Original post on X](<https://x.com/su3060lab/status/2128783856031400172>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-export-fps-audio-duration-sync>)
+
+<a id="closed-mouth-first-frame-product-dialogue"></a>
+
+### Product Dialogue Beyond a Closed-Mouth First Frame
+
+[![Three labeled phone-framing panels showing a simulated presenter holding a product bottle](<https://pbs.twimg.com/amplify_video_thumb/2129391779044823040/img/wrAbBHFXquFX1mgj.jpg>)](<https://x.com/superfang119/status/2129392022478110927>)
+
+A product demo uses multi-image references for sustained speech and reserves first-frame I2V for a short reaction.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Use separate presenter and product references for the spoken take when a closed-mouth first frame restricts articulation. Reserve first-frame I2V for a brief reaction. Try fixed phone framing or subtle handheld movement when room continuity matters.
+
+**Shared by:** [@superfang119](<https://x.com/superfang119>)
+
+[Original post on X](<https://x.com/superfang119/status/2129392022478110927>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#closed-mouth-first-frame-product-dialogue>)
 
 <a id="category-motion-graphics"></a>
 
@@ -18818,23 +18976,23 @@ Measure encode and decode separately after updating ComfyUI; compare default acc
 
 <a id="pi-h3-dwd-base-two-step-comparison"></a>
 
-### Pi H3 DWD Base and Two Step Comparison
+### Pi H3 DWD Speed and First-Frame Drift
 
-[![Labeled skeleton-at-computer comparison: H3 Base twenty-five steps on the left and pi-H3 DWD two steps on the right](<https://pbs.twimg.com/amplify_video_thumb/2124323946631970816/img/P9HslITqw97OetMb.jpg>)](<https://x.com/DeepForest_Inc/status/2124325277966967199>)
+[![Side-by-side pi-H3 1.0 and 1.5 pocket-watch shots with cyan first-frame edges and a similarity plot](<https://pbs.twimg.com/amplify_video_thumb/2128561389195149312/img/Z8uMqyf4WeSKo94g.jpg>)](<https://x.com/plasm0/status/2128561649950880075>)
 
-An RTX 5090 comparison tests five-second H3 Base and pi-H3 DWD, pairing a large timing reduction with softer fine detail.
+Tests pair older base-versus-DWD timing with a matched pi-H3 1.0 and 1.5 check for composition drift in 15-second shots.
 
-**Model:** MiniMax H3 / pi-H3 DWD
+**Model:** MiniMax H3 / pi-H3 DWD (1.0 and 1.5)
 
 *The creator did not publish the full prompt for this example.*
 
 #### How to adapt it
 
-Compare Base and DWD with matched scenes, dimensions and attention precision. Recheck older INT8 Sol-Attn results with the author-recommended Spark or Kijai BF16 Sol-Attn workflow; inspect fine detail, motion and full elapsed time.
+Hold the first frame, seed and fixed-camera instruction constant. Overlay the first-frame edges and compare composition through time. For speed decisions, check two and four steps separately with matched attention precision.
 
-**Shared by:** [🟢DeepForest\_Studio\_AI🟢](<https://x.com/DeepForest_Inc>)
+**Shared by:** [@plasm0](<https://x.com/plasm0>)
 
-[Original post on X](<https://x.com/DeepForest_Inc/status/2124325277966967199>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pi-h3-dwd-base-two-step-comparison>)
+[Original post on X](<https://x.com/plasm0/status/2128561649950880075>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pi-h3-dwd-base-two-step-comparison>)
 
 <a id="multi-round-vae-audio-video-reconstruction"></a>
 
@@ -18895,6 +19053,146 @@ Compare sampler off/on with matched prompts and actual seeds across several clip
 **Shared by:** [みみみ](<https://x.com/mmm_tech>)
 
 [Original post on X](<https://x.com/mmm_tech/status/2126800240900780116>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#seven-seed-logo-stability-sampler-tradeoff>)
+
+<a id="ncnn-vulkan-windows-memory-disk-budget"></a>
+
+### H3 ncnn Vulkan Memory and Disk Limits on Windows
+
+[![Successful short laptop test preview of a pink-haired character in a forest](<https://pbs.twimg.com/amplify_video_thumb/2128827336003076096/img/7oXSWBSJ1MCxVsLA.jpg>)](<https://x.com/namatorihamu/status/2128827351178047912>)
+
+Windows ncnn Vulkan field tests show text-encoder and VAE memory failures, a successful 6 GB laptop run and a separate disk timing.
+
+**Model:** MiniMax H3 (ncnn Vulkan)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Check which stage fails before reducing the memory budget. On a 6 GB laptop the author passed VAE decode at a 3,072 MiB budget. Measure resident RAM and reserve weight and temporary disk space.
+
+**Shared by:** [@namatorihamu](<https://x.com/namatorihamu>)
+
+[Original post on X](<https://x.com/namatorihamu/status/2128827351178047912>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ncnn-vulkan-windows-memory-disk-budget>)
+
+<a id="motion-context-native-cut-ghosting-fix"></a>
+
+### Motion Context Ghosting Repair with a Native Cut
+
+[![Two rows of M17 comparison frames showing early double exposure above and the rerun with a scheduled native cut below](<https://pbs.twimg.com/media/HYSKUFNa4AAKaWP.jpg>)](<https://x.com/superfang119/status/2127198424181453167>)
+
+A 22-frame H3 continuation uses a native cut at 1.50 seconds to avoid ghosting during a close-up-to-wide transition.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Keep the inherited poses coherent through the opening of the new segment and schedule the major change at an explicit cut. Budget the 22 lead-in frames that will be trimmed and shift positive AddGuide frame indices by the same amount for this setup.
+
+**Shared by:** [@superfang119](<https://x.com/superfang119>)
+
+[Original post on X](<https://x.com/superfang119/status/2127198424181453167>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#motion-context-native-cut-ghosting-fix>)
+
+<a id="rust-cuda-h3-cold-warm-comparison"></a>
+
+### Rust CUDA H3 Cold, Warm and Co-Resident Runs
+
+[![Two anime characters in the local Gemma and H3 dialogue-loop preview](<https://pbs.twimg.com/amplify_video_thumb/2128682495763943424/img/YQ5izwuH5MZShFA0.jpg>)](<https://x.com/yu_ichi_suzuki/status/2128682591851319638>)
+
+A Rust/CUDA H3 engine is timed cold and warm, then runs a local Gemma and H3 dialogue loop on one RTX 5090.
+
+**Model:** MiniMax H3 (Pika 6-step / pi-H3 v1.5)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Time startup, model-resident generation and finishes independently. If a local LLM shares the card, measure script-to-video time over many turns and state whether external comments, streaming and compositing are included.
+
+**Shared by:** [@yu\_ichi\_suzuki](<https://x.com/yu_ichi_suzuki>)
+
+[Original post on X](<https://x.com/yu_ichi_suzuki/status/2128682591851319638>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#rust-cuda-h3-cold-warm-comparison>)
+
+<a id="apple-silicon-mlx-adaln-precompute"></a>
+
+### Apple Silicon MLX AdaLN Precompute
+
+[![Labeled single-window MLX sample of a blacksmith striking metal, with native stereo and AdaLN notes](<https://pbs.twimg.com/amplify_video_thumb/2127758628098842625/img/hSJ0ID9UQI8r0-ND.jpg>)](<https://x.com/vanchYe/status/2128293142440874071>)
+
+An MLX port caches timestep-only AdaLN modulation before inference and demonstrates H3 video with native stereo audio on a Mac.
+
+**Model:** MiniMax H3 / pi-H3 (MLX)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Precompute timestep-only modulation for a fixed inference schedule, unload the projection weights, and measure net memory including the retained cache. Track encoder memory and sparse-attention speed separately.
+
+**Shared by:** [@vanchYe](<https://x.com/vanchYe>)
+
+[Original post on X](<https://x.com/vanchYe/status/2128293142440874071>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#apple-silicon-mlx-adaln-precompute>)
+
+<a id="h3-orbit-4d-gaussian-splat-alignment"></a>
+
+### H3 Orbit Views for 4D Gaussian Splat Alignment
+
+[![Blender viewport showing the early 4D Gaussian-splat avatar playback](<https://pbs.twimg.com/amplify_video_thumb/2128376970165833728/img/iuGpCsnkAvlskZqN.jpg>)](<https://x.com/_ryomu_/status/2128378015793229832>)
+
+Front-facing H3 footage supplies per-frame orbit views for 4D Gaussian splats, with reference-scale alignment to reduce jitter.
+
+**Model:** MiniMax H3 (FL2VA and 360° Orbit LoRA)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Generate front-facing motion, then make an orbit around each selected pose. Estimate camera poses and train a splat per timestep. Align them in a shared coordinate system with a fixed scale before judging jitter from a side view.
+
+**Shared by:** [@\_ryomu\_](<https://x.com/_ryomu_>)
+
+[Original post on X](<https://x.com/_ryomu_/status/2128378015793229832>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#h3-orbit-4d-gaussian-splat-alignment>)
+
+<a id="dual-v100-sequence-parallel-offload"></a>
+
+### Dual V100 Sequence Parallel H3 Test
+
+[![Preview frame of the author’s rooftop action clip from the dual-V100 inference test](<https://pbs.twimg.com/amplify_video_thumb/2129040714982158336/img/_vRRlQo6TMQdCmA6.jpg>)](<https://x.com/pirosap/status/2129045025497694442>)
+
+A two-card V100 experiment runs H3 sequence parallel with streamed weights and FP16 attention to reduce one clip’s render time.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+On older accelerators, measure the same clip before and after enabling sequence parallelism. Track host-to-device weight transfer and attention precision, and check whether the gain holds across resolutions.
+
+**Shared by:** [@pirosap](<https://x.com/pirosap>)
+
+[Original post on X](<https://x.com/pirosap/status/2129045025497694442>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#dual-v100-sequence-parallel-offload>)
+
+<a id="codecopsd-ref2va-reference-count-benchmark"></a>
+
+### CodecOPSD Ref2VA Reference Count Benchmark
+
+[![Stock H3 and CodecOPSD benchmark title card showing image and dance-video inputs](<https://pbs.twimg.com/amplify_video_thumb/2129264148055760896/img/snbK_9lkx2pRUx2C.jpg>)](<https://x.com/plasm0/status/2129269883255091273>)
+
+An RTX 5090 comparison times stock H3 and CodecOPSD with one pair versus two pairs of image and video references.
+
+**Model:** MiniMax H3 Ref2VA (CodecOPSD comparison)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Benchmark stock Ref2VA and CodecOPSD at the number of references your shot needs. Match seed, reference resolution and other settings within each pair, and inspect identity and motion before choosing the faster path.
+
+**Shared by:** [@plasm0](<https://x.com/plasm0>)
+
+[Original post on X](<https://x.com/plasm0/status/2129269883255091273>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#codecopsd-ref2va-reference-count-benchmark>)
 
 ## Suggest a prompt
 
