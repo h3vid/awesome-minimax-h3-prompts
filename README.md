@@ -5,18 +5,18 @@ A curated collection of MiniMax H3 video prompts and notable creator examples, w
 
 **[Browse the visual gallery](<https://h3vid.app/minimax-h3-prompts>)** · [Open the MiniMax H3 Prompt Generator](<https://h3vid.app/minimax-h3-prompt-generator>)
 
-The collection currently contains **786 verified examples**, with sources reviewed through **2026-12-06**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
+The collection currently contains **803 verified examples**, with sources reviewed through **2026-12-13**. Examples are grouped by creative task, with supporting workflows at the end. Each group keeps its editorial order. Some creators publish full prompts, while others share fragments or workflow examples.
 
 ## Browse by category
 
-- [Cinematic & camera](<#category-cinematic-camera>) (105)
-- [Storyboards & sequences](<#category-storyboard>) (100)
+- [Cinematic & camera](<#category-cinematic-camera>) (109)
+- [Storyboards & sequences](<#category-storyboard>) (102)
 - [Anime & animation](<#category-anime-animation>) (59)
-- [References & consistency](<#category-reference-character>) (93)
+- [References & consistency](<#category-reference-character>) (98)
 - [Music videos & dance](<#category-music-dance>) (86)
-- [Dialogue & audio](<#category-dialogue-audio>) (56)
+- [Dialogue & audio](<#category-dialogue-audio>) (58)
 - [Motion graphics & titles](<#category-motion-graphics>) (42)
-- [ComfyUI & workflows](<#category-workflows>) (245)
+- [ComfyUI & workflows](<#category-workflows>) (249)
 
 <a id="category-cinematic-camera"></a>
 
@@ -2926,6 +2926,88 @@ For a continuous move between keyframes, describe a single unbroken camera path 
 **Shared by:** [@hAru\_mAki\_ch](<https://x.com/hAru_mAki_ch>)
 
 [Original post on X](<https://x.com/hAru_mAki_ch/status/2127908222489264542>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#five-keyframe-one-take-loop-cut-repair>)
+
+<a id="addguide-keyframe-landing-error"></a>
+
+### Measuring Keyframe Accuracy with AddGuide
+
+[![Pixel-art café attendant in a black dress and white apron by a sunny window](<https://pbs.twimg.com/ext_tw_video_thumb/2129500838099873792/pu/img/18-fxSdcu4IHM9s6.jpg>)](<https://x.com/su3060lab/status/2129500858194784522>)
+
+A pixel-art café shot tests how closely H3 reaches a pose when the guide is pinned to a frame instead of supplied as a general reference.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Pick the frames where the poses must land. Compare the rendered frames with their targets in both runs, then watch the frames in between for stalls. The author reports a mean absolute difference of 3.4–5.5 with AddGuide and 36–50 with references.
+
+**Shared by:** [@su3060lab](<https://x.com/su3060lab>)
+
+[Original post on X](<https://x.com/su3060lab/status/2129500858194784522>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#addguide-keyframe-landing-error>)
+
+<a id="oven-loaf-existing-score"></a>
+
+### Opening an Existing Score as Bread Rises
+
+[![A scored round loaf lit through the oven door](<https://pbs.twimg.com/amplify_video_thumb/2129640768105009152/img/v74Nw1Wk2YLRNnqe.jpg>)](<https://x.com/GlennHasABeard/status/2129640858097942884>)
+
+A locked view through an oven door starts with a visible cut in the dough. The prompt gives that cut just one way to change over 15 seconds.
+
+**Model:** MiniMax H3
+
+```text
+The score only opens wider as the loaf rises
+```
+
+#### How to adapt it
+
+Start with the slit already visible. Name the existing feature and link its widening to the rise of the loaf. Check the first and last frames for new cuts or a change in direction.
+
+**Shared by:** [@GlennHasABeard](<https://x.com/GlennHasABeard>)
+
+[Original post on X](<https://x.com/GlennHasABeard/status/2129640858097942884>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#oven-loaf-existing-score>)
+
+<a id="kinetix-crosswalk-speed-control"></a>
+
+### KinetiX Speed Control at a Busy Crossing
+
+[![Three animated pedestrian crossings labeled +8, no LoRA (0) and −8](<https://pbs.twimg.com/amplify_video_thumb/2129807400224129025/img/qS0KrOu-QZ9_xnUz.jpg>)](<https://x.com/sep_is_heim/status/2129808013242646738>)
+
+Three views of the same animated crosswalk compare positive, zero and negative KinetiX Time Accelerator strengths.
+
+**Model:** MiniMax H3 (KinetiX Time Accelerator)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Use the center panel as the baseline. In a correction, the creator confirms that positive values speed up motion and negative values slow it down. Compare +8 and −8 against zero, then check that vehicles still travel in the right direction.
+
+**Shared by:** [@sep\_is\_heim](<https://x.com/sep_is_heim>)
+
+[Original post on X](<https://x.com/sep_is_heim/status/2129808013242646738>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#kinetix-crosswalk-speed-control>)
+
+<a id="quarter-turn-3dgs-setting-changes"></a>
+
+### Changing Locations on Each Quarter Turn
+
+[![Front view of a person in purple seated on a folding chair in a garden](<https://pbs.twimg.com/amplify_video_thumb/2129939034684428288/img/d_sG8Qjmr-ohWBBC.jpg>)](<https://x.com/1t00000/status/2129939987416367131>)
+
+Four views from a 3D Gaussian splat of a seated person guide an orbit through a garden, a city street, dunes and an industrial building.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Render the subject from four directions. Assign one setting to each 90-degree turn and use the chair and shoulder line to check orientation at every change. Compare the final front view with the opening pose.
+
+**Shared by:** [@1t00000](<https://x.com/1t00000>)
+
+[Original post on X](<https://x.com/1t00000/status/2129939987416367131>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#quarter-turn-3dgs-setting-changes>)
 
 <a id="category-storyboard"></a>
 
@@ -5881,6 +5963,84 @@ Keep a stable shot list and character references; queue replacements during play
 **Shared by:** [Gabi C. Duncombe](<https://x.com/gcduncombe>)
 
 [Original post on X](<https://x.com/gcduncombe/status/2117328200296776179>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#clips-of-theseus-background-shot-replacement>)
+
+<a id="baidi-eight-shot-dialogue"></a>
+
+### Eight Shots for a Deathbed Conversation
+
+[![A visitor kneels beside a candlelit bed in a dark room](<https://pbs.twimg.com/amplify_video_thumb/2129998770813259776/img/1L7WBqZddvPE7AMK.jpg>)](<https://x.com/PixelAigc/status/2130070851089543234>)
+
+A Chinese shot list pairs each line with framing and a sound cue, then leaves the final second for a silent reaction.
+
+**Model:** MiniMax H3 (pi-H3 1.5v)
+
+```text
+# MiniMax H3 提示词｜15秒，三国演义 白帝城托孤，历史剧质感，正反打，特写+中景，无全身镜头，16:9，24fps，2K，无字幕无水印，口型对齐
+output_spec：15秒，16:9，24fps，2K，94版三国影像风格，暗沉病榻暖烛光影，低饱和古色调，胶片颗粒，情绪沉郁悲凉。镜头仅限特写、近景、中景、过肩，禁止全身镜头，正反打硬切。面部稳定，音色区分清晰：刘备气息虚弱沙哑，心力交瘁；诸葛亮声线沉稳悲切，恭敬恳切。
+integrated_multimodal_description：白帝城永安宫寝殿，帷幔厚重，烛火摇曳，药碗静放于榻边。刘备卧于病榻，面色枯槁；诸葛亮跪坐榻前，素衣垂首，神色哀戚，殿内静谧压抑。
+
+[Shot1] 00:00-00:02｜特写｜刘备，烛火映着憔悴面容，气息微弱
+刘备：孔明……
+SFX：烛火噼啪，殿内安静底噪
+
+[Shot2] 00:02-00:04｜特写正反打｜诸葛亮抬眼，眼眶泛红
+诸葛亮：臣在。
+SFX：衣料轻响
+
+[Shot3] 00:04-00:06｜过肩特写｜刘备抬手，缓缓指向案上遗诏
+刘备：若嗣子可辅，则辅之。
+SFX：指尖轻叩榻沿
+
+[Shot4] 00:06-00:08｜近景｜刘备目光沉沉，一字一句
+刘备：如其不才，君可自取。
+SFX：弦乐低音缓缓起
+
+[Shot5] 00:08-00:10｜特写｜诸葛亮大惊，俯身叩首
+诸葛亮：臣安敢不竭股肱之力！
+SFX：额头触地闷响
+
+[Shot6] 00:10-00:12｜特写正反打｜刘备看着他，眼底含泪
+刘备：汉室江山，就托付于你了。
+SFX：呼吸声
+
+[Shot7] 00:12-00:14｜双人中景｜诸葛亮伏地长拜，脊背颤动
+诸葛亮：臣必鞠躬尽瘁，死而后已！
+SFX：鼓点轻落
+
+[Shot8] 00:14-00:15｜面部特写收束｜刘备缓缓闭上眼，烛影晃动
+SFX：音乐缓缓收住，余音苍凉
+
+overall_soundscape：永安宫空旷混响，烛芯噼啪，轻微衣料摩擦、跪拜声响，人声清晰不被掩盖
+non_diegetic_music：苍凉沉郁的古风弦乐，辅以低沉大鼓，对白时压低音量，结尾留白
+```
+
+#### How to adapt it
+
+Give each speaker a distinct vocal quality and reserve the two-shot for the response. Check who is visible at every line change. The posted clip includes subtitles despite the instruction to omit them. Review text and timing before delivery.
+
+**Shared by:** [@PixelAigc](<https://x.com/PixelAigc>)
+
+[Original post on X](<https://x.com/PixelAigc/status/2130070851089543234>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#baidi-eight-shot-dialogue>)
+
+<a id="unexpected-exit-comedy-rewrite"></a>
+
+### Turning an Accidental Exit into a Comedy Beat
+
+[![Opening view of a dark courtyard with an arched gate and a row of flags](<https://pbs.twimg.com/amplify_video_thumb/2131841461222305792/img/OG2Z03zlO4Kt-FSf.jpg>)](<https://x.com/hiwise_aigc/status/2131932121652469899>)
+
+When the lead runs away after a kick, the editor keeps the unexpected exit and rewrites a martial arts scene around it.
+
+**Model:** MiniMax H3 INT8 (Ref2VA with pi-Flow)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Mark the last believable action and the moment the actor leaves. Write a reaction that gives the exit a motive. Time the new dialogue and comedy score to the retreat, then cut back to the other character for the payoff.
+
+**Shared by:** [@hiwise\_aigc](<https://x.com/hiwise_aigc>)
+
+[Original post on X](<https://x.com/hiwise_aigc/status/2131932121652469899>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#unexpected-exit-comedy-rewrite>)
 
 <a id="category-anime-animation"></a>
 
@@ -9367,6 +9527,106 @@ Name the subject explicitly in the whole-frame style instruction. Describe the s
 **Shared by:** [@plasm0](<https://x.com/plasm0>)
 
 [Original post on X](<https://x.com/plasm0/status/2127566106759979435>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ref2va-whole-frame-woodblock-style-test>)
+
+<a id="fourfold-face-crop-repaint"></a>
+
+### A Fourfold Crop for Small Faces in Wide Shots
+
+[![Illustrated group by a window with the original above two levels of redraw strength](<https://pbs.twimg.com/media/HY1o4KBaMAAduP-.jpg>)](<https://x.com/shinzi_ai/status/2129473518186406007>)
+
+Two comparison sheets show how a local H3 redraw changes faces in a group shot and how mask size affects a hallway portrait.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Enlarge a 336×192 crop to 1344×768, redraw it in H3, then scale it back into the original shot. For a moving face, track the mask and compare a face-only patch with a wider one. Watch the wall edges for warping.
+
+**Shared by:** [@shinzi\_ai](<https://x.com/shinzi_ai>)
+
+[Original post on X](<https://x.com/shinzi_ai/status/2129473518186406007>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#fourfold-face-crop-repaint>)
+
+<a id="blink-only-last-frame-hair-cleanup"></a>
+
+### A Three-Second Blink to Clean Up Portrait Hair
+
+[![Portrait before and after extraction of the last frame of a three-second video](<https://pbs.twimg.com/media/HY2fRQwaMAA9fKL.jpg>)](<https://x.com/RicoProject/status/2129533374947873095>)
+
+A portrait with rippled hair texture becomes the first frame of a short H3 clip. The creator compares the last frame with the original still.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Lock the camera and ask for a blink as the only movement. Extract the last frame after three seconds. Inspect individual strands at the same zoom, then check the expression and accessories before keeping the new still.
+
+**Shared by:** [@RicoProject](<https://x.com/RicoProject>)
+
+[Original post on X](<https://x.com/RicoProject/status/2129533374947873095>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#blink-only-last-frame-hair-cleanup>)
+
+<a id="avatar-idle-return-to-speaking-pose"></a>
+
+### Matching Idle Clips to a Live Avatar’s Speaking Pose
+
+[![Phone and monitor showing the virtual host during a streaming test](<https://pbs.twimg.com/amplify_video_thumb/2129967116556386304/img/cLPfe9urT-id5q49.jpg>)](<https://x.com/laozhang1982/status/2129967537903604097>)
+
+A streaming setup uses H3 to prepare short breaks for a virtual host. Each outfit has its own bank of gestures that return to the speaking pose.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Save the host’s speaking pose for each outfit. Match both ends of a tea sip or phone check to that pose. Test the cut into and out of the break with the live speech system before making more variations.
+
+**Shared by:** [@laozhang1982](<https://x.com/laozhang1982>)
+
+[Original post on X](<https://x.com/laozhang1982/status/2129967537903604097>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#avatar-idle-return-to-speaking-pose>)
+
+<a id="dance-frame-120-handoff"></a>
+
+### Frame 120 Handoffs for a Three-Part Dance
+
+[![A dancer in a red top and black trousers standing between two arched windows](<https://pbs.twimg.com/amplify_video_thumb/2129993121689907200/img/5gDJZcXGQAhnHLEN.jpg>)](<https://x.com/hiwise_aigc/status/2130127728183771266>)
+
+A dance transfer uses four extra frames per segment and combines the handoff pose with two fixed identity references on an 8 GB GPU.
+
+**Model:** MiniMax H3 Ref2VA (CodecOPSD)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Generate 124 frames per segment at 24 fps. Feed frame 120, a headshot and a full-body image into the next segment. Keep only the first 120 frames of each take. Check the joins at five and ten seconds before upscaling all 360 frames.
+
+**Shared by:** [@hiwise\_aigc](<https://x.com/hiwise_aigc>)
+
+[Original post on X](<https://x.com/hiwise_aigc/status/2130127728183771266>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#dance-frame-120-handoff>)
+
+<a id="wakayama-orbit-photo-coverage"></a>
+
+### Checking Unseen Sides of a Castle Orbit
+
+[![Aerial view over a castle and trees surrounded by city blocks](<https://pbs.twimg.com/amplify_video_thumb/2131595187986329600/img/RWJk5cRWStCcn7Rd.jpg>)](<https://x.com/showaradio/status/2131595233972646162>)
+
+A Blender orbit of Wakayama Castle guides H3 camera motion. The creator reports invented streets where the reference photo lacks coverage.
+
+**Model:** MiniMax H3 (Ref2VA)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Use a video reference for the path, smooth the terrain and gather photos for each side of the route. Check landmarks at each quarter turn. Compare one continuous take with stitched passes to spot a camera reset at the joins.
+
+**Shared by:** [@showaradio](<https://x.com/showaradio>)
+
+[Original post on X](<https://x.com/showaradio/status/2131595233972646162>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#wakayama-orbit-photo-coverage>)
 
 <a id="category-music-dance"></a>
 
@@ -13208,6 +13468,60 @@ Use separate presenter and product references for the spoken take when a closed-
 **Shared by:** [@superfang119](<https://x.com/superfang119>)
 
 [Original post on X](<https://x.com/superfang119/status/2129392022478110927>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#closed-mouth-first-frame-product-dialogue>)
+
+<a id="rooftop-lightning-thunder-cues"></a>
+
+### Timing Thunder to Lightning in a Rooftop Pool
+
+[![An elf in sunglasses rests in a rooftop pool as lightning flashes over the skyline](<https://pbs.twimg.com/amplify_video_thumb/2129929972122787840/img/SunE4vbt0F2VEG9k.jpg>)](<https://x.com/aimikoda/status/2129931165813379425>)
+
+The artist pairs a Niji first frame with an H3 prompt that links repeated flashes, reflected light and thunder around a relaxed pool guest.
+
+**Model:** MiniMax H3
+
+#### First frame · Midjourney Niji v8 · `en`
+
+```text
+Distant wide shot of a female elf relaxing inside an inflatable swimming pool on the rooftop of a modern apartment building during a torrential rainstorm. Wearing sunglasses and holding a tropical drink, she rests both arms along the edge of the pool. Thunderclouds, heavy rainfall, distant lightning and an expansive metropolitan skyline. --ar 16:9 --sref 4021666397 --stylize 1000 --niji 8
+```
+
+#### Video · MiniMax H3 · `en`
+
+```text
+Static, locked-off camera. Distant wide shot of a female elf relaxing in an inflatable swimming pool on the rooftop of a modern apartment building during a torrential thunderstorm. Wearing sunglasses, she leans back with her arms resting along the pool's rim, casually sipping a tropical drink. An expansive metropolitan skyline stretches beneath dark, turbulent thunderclouds.
+
+Heavy rain continuously splashes against the rooftop and pool surface. Powerful branching lightning bolts repeatedly tear across the sky, briefly illuminating the entire city and rooftop with intense white-blue flashes. Dynamic light reflections appear across the wet surfaces, pool water and her sunglasses. Each lightning flash is followed by a deep, roaring thunderclap.
+
+Despite the violent storm, she remains completely relaxed and unbothered, peacefully enjoying her drink.
+```
+
+#### How to adapt it
+
+Keep the character calm and the camera fixed. Give each flash visible surfaces to light up, then place one thunderclap after it. Check the timing of each pair separately against the continuous rain.
+
+**Shared by:** [@aimikoda](<https://x.com/aimikoda>)
+
+[Original post on X](<https://x.com/aimikoda/status/2129931165813379425>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#rooftop-lightning-thunder-cues>)
+
+<a id="irodori-blind-voice-comparison"></a>
+
+### A Blind Voice Test for Inflection and Laughter
+
+[![Two numbered kitchen portraits with the first highlighted in a Japanese voice quiz](<https://pbs.twimg.com/amplify_video_thumb/2130521474964541440/img/mrQOp7aUnCDkLEbO.jpg>)](<https://x.com/AIkatachilab/status/2130521536109101118>)
+
+Two takes use the same picture and prompt. The creator asks listeners to distinguish H3 speech from an Irodori voice.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Hide the voice labels and play each take once for speaker identity and again for pitch and laughter. Then watch the mouth from the front and in profile. The creator heard consistent voices in both sets but more pitch movement with Irodori.
+
+**Shared by:** [@AIkatachilab](<https://x.com/AIkatachilab>)
+
+[Original post on X](<https://x.com/AIkatachilab/status/2130521536109101118>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#irodori-blind-voice-comparison>)
 
 <a id="category-motion-graphics"></a>
 
@@ -19056,11 +19370,11 @@ Compare sampler off/on with matched prompts and actual seeds across several clip
 
 <a id="ncnn-vulkan-windows-memory-disk-budget"></a>
 
-### H3 ncnn Vulkan Memory and Disk Limits on Windows
+### H3 ncnn Vulkan Resolution and Memory Limits
 
-[![Successful short laptop test preview of a pink-haired character in a forest](<https://pbs.twimg.com/amplify_video_thumb/2128827336003076096/img/7oXSWBSJ1MCxVsLA.jpg>)](<https://x.com/namatorihamu/status/2128827351178047912>)
+[![A cat crosses a wet street at night in the larger resolution test](<https://pbs.twimg.com/amplify_video_thumb/2129752149429276672/img/G9_skfl1eRxnU6UY.jpg>)](<https://x.com/zwasd5123jason/status/2129752261157064916>)
 
-Windows ncnn Vulkan field tests show text-encoder and VAE memory failures, a successful 6 GB laptop run and a separate disk timing.
+An RTX 4060 Ti test holds the prompt, seed and duration fixed. A 2.33-second clip took 37.5 minutes at 640×352 and 69 at 1280×736.
 
 **Model:** MiniMax H3 (ncnn Vulkan)
 
@@ -19068,11 +19382,11 @@ Windows ncnn Vulkan field tests show text-encoder and VAE memory failures, a suc
 
 #### How to adapt it
 
-Check which stage fails before reducing the memory budget. On a 6 GB laptop the author passed VAE decode at a 3,072 MiB budget. Measure resident RAM and reserve weight and temporary disk space.
+Compare the same 50-step, seed-42 clip at both sizes. The author reports 3.1 and 3.6 GB of VRAM and needed an explicit RAM budget at 1280×736. Check the failing stage and disk space. In a separate 6 GB Windows laptop test, a 3,072 MiB budget let VAE decoding finish.
 
-**Shared by:** [@namatorihamu](<https://x.com/namatorihamu>)
+**Shared by:** [@zwasd5123jason](<https://x.com/zwasd5123jason>)
 
-[Original post on X](<https://x.com/namatorihamu/status/2128827351178047912>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ncnn-vulkan-windows-memory-disk-budget>)
+[Original post on X](<https://x.com/zwasd5123jason/status/2129752261157064916>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#ncnn-vulkan-windows-memory-disk-budget>)
 
 <a id="motion-context-native-cut-ghosting-fix"></a>
 
@@ -19193,6 +19507,86 @@ Benchmark stock Ref2VA and CodecOPSD at the number of references your shot needs
 **Shared by:** [@plasm0](<https://x.com/plasm0>)
 
 [Original post on X](<https://x.com/plasm0/status/2129269883255091273>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#codecopsd-ref2va-reference-count-benchmark>)
+
+<a id="sequential-window-alley-reset"></a>
+
+### Preventing Scene Resets in a 30-Second Walk
+
+[![Stacked alley views of a woman walking a bicycle with sunflowers under an arch](<https://pbs.twimg.com/amplify_video_thumb/2129602983604387842/img/D6iz-A7RKk3GxJJG.jpg>)](<https://x.com/superfang119/status/2129603814600929554>)
+
+A stacked H3 comparison shows a returning archway in one run and a continuous walk in the other across eight sampling windows.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Track a landmark through every overlap. Compare zero sequential steps with four sequential and two joint steps. Carry the last five video frames and lock the full audio overlap. Check whether the landmark stays behind the walker after she passes it.
+
+**Shared by:** [@superfang119](<https://x.com/superfang119>)
+
+[Original post on X](<https://x.com/superfang119/status/2129603814600929554>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#sequential-window-alley-reset>)
+
+<a id="tela-comfyui-sd-cpp-warm-memory"></a>
+
+### Warm Renders and Memory Across Three H3 Engines
+
+[![Three views of a figure on a rainlit street labeled tela, ComfyUI and sd.cpp with timing data](<https://pbs.twimg.com/amplify_video_thumb/2129500578384601088/img/J67U691Kc-240rxF.jpg>)](<https://x.com/superfang119/status/2129750238164345209>)
+
+One RTX PRO 6000 runs a five-second clip with audio in tela, ComfyUI and stable-diffusion.cpp. A longer test checks 30 consecutive tela renders.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Time the first load and warm renders separately. Track peak VRAM and host memory on both. In the sd.cpp test, tiled Sol VAE decoding saved about 15 GB of VRAM but took 59.8 seconds versus 13.3 seconds untiled. Check how much memory you actually need to save.
+
+**Shared by:** [@superfang119](<https://x.com/superfang119>)
+
+[Original post on X](<https://x.com/superfang119/status/2129750238164345209>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#tela-comfyui-sd-cpp-warm-memory>)
+
+<a id="pi-h3-two-pass-ringing-and-ridges"></a>
+
+### Separating Audio Ringing from Cheek Artifacts
+
+[![First panel of a five-way comparison showing a woman walking along a sunny beach](<https://pbs.twimg.com/amplify_video_thumb/2130675141868974080/img/pwDZm2i7-_cmktRM.jpg>)](<https://x.com/dhrtha/status/2130677153583001628>)
+
+Five versions of a 43-second sequence let viewers compare skin texture and audio ringing across AnyFlow, UltraFrame and pi-H3.
+
+**Model:** MiniMax H3 (AnyFlow 2.0, UltraFrame and pi-H3 1.5 DWD)
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare the pi-H3 runs at 1:29 and 3:00. Keep first-pass audio free of fresh noise during the second pass and listen for ringing. Test the CONSERVATIVE_v5 upscaler at 864×480 separately and inspect diagonal cheek marks in clip three.
+
+**Shared by:** [@dhrtha](<https://x.com/dhrtha>)
+
+[Original post on X](<https://x.com/dhrtha/status/2130677153583001628>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#pi-h3-two-pass-ringing-and-ridges>)
+
+<a id="spark-sol-motion-contact-check"></a>
+
+### Checking Hand Motion with Spark and Sol Attention
+
+[![Three tennis frames labeled dense, sol-attn and spark-attn showing different ball positions](<https://pbs.twimg.com/amplify_video_thumb/2131238230507061248/img/_bUQxCI31Fzl8iEM.jpg>)](<https://x.com/sep_is_heim/status/2131238250132247015>)
+
+Tennis and guitar clips compare hand contact and render time across dense attention, Spark and Sol.
+
+**Model:** MiniMax H3
+
+*The creator did not publish the full prompt for this example.*
+
+#### How to adapt it
+
+Compare dense attention, Spark at 20% keep and Sol at tau 1.3. Inspect the ball grip and the fingers on the guitar. The author saw a changed grip with Sol in the tennis shot and little visual difference between the sparse modes on guitar.
+
+**Shared by:** [@sep\_is\_heim](<https://x.com/sep_is_heim>)
+
+[Original post on X](<https://x.com/sep_is_heim/status/2131238250132247015>) · [View in the H3Vid gallery](<https://h3vid.app/minimax-h3-prompts#spark-sol-motion-contact-check>)
 
 ## Suggest a prompt
 
